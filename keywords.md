@@ -14,11 +14,11 @@ After a neuron receives information, it uses an **activation function** to decid
 
 ---
 
-### **Loss Function (Entropy, etc.)**
+### **Loss Function (Cross-Entropy, etc.)**
 
 A **loss function** tells the network how well or poorly it is doing. The goal is to minimize the loss (make it as small as possible).
 
-- **Entropy**: A specific type of loss function that measures how "surprising" or "uncertain" the network's predictions are. Lower entropy means better predictions.
+- **Cross-entropy**: A common loss function for classification. It measures how far the predicted probabilities are from the correct answers. Lower cross-entropy means better predictions.
 
 ---
 
